@@ -96,6 +96,8 @@ World Models
 
 ## Spatial Reasoning Models
 
+* **Spatial-Interactor: Learning Spatial Reasoning through Interaction with the Observable Physical World** (2026) [[Paper](https://arxiv.org/abs/2609.23038)] [[Code](https://github.com/ZJU-OmniAI/Spatial-Interactor)] [[Project](https://zju-omniai.github.io/Spatial-Interactor/)]
+
 * **SpatialVLM: Endowing Vision-Language Models with Spatial Reasoning Capabilities** (2024) [[Paper](https://arxiv.org/abs/2401.12168)]
 * **SAT: Spatial Aptitude Training for Multimodal Language Models** (2025) [[Paper](https://arxiv.org/abs/2412.07755)]
 * **BLINK: Multimodal Large Language Models Can See but Not Perceive** (2024) [[Paper](https://arxiv.org/abs/2310.05918)]
