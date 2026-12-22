@@ -49,6 +49,7 @@ World Models
 * **Learning 3D Persistent Embodied World Models** (2025) [[Paper](https://arxiv.org/abs/2505.05495)]
 * **3D-Belief: Embodied Belief Inference via Generative 3D World Modeling** (2026) [[Paper](https://arxiv.org/abs/2605.11367)]
 * **Embody4D: A Generalist 4D World Model for Embodied AI** (2026) [[Paper](https://arxiv.org/abs/2605.01799)]
+* **Zero-shot World Models Are Developmentally Efficient Learners** (2026) [[Paper](https://arxiv.org/abs/2604.10333)] [[GitHub](https://github.com/awwkl/ZWM)]
 
 ---
 
