@@ -99,6 +99,7 @@ World Models
 * **SpatialVLM: Endowing Vision-Language Models with Spatial Reasoning Capabilities** (2024) [[Paper](https://arxiv.org/abs/2401.12168)]
 * **SAT: Spatial Aptitude Training for Multimodal Language Models** (2025) [[Paper](https://arxiv.org/abs/2412.07755)]
 * **BLINK: Multimodal Large Language Models Can See but Not Perceive** (2024) [[Paper](https://arxiv.org/abs/2310.05918)]
+* **Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model** (2026) [[Paper](https://arxiv.org/abs/2610.32177)] [[GitHub](https://github.com/neuroailab/psi-0.6)]
 
 ---
 
